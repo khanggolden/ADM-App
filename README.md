@@ -13,8 +13,8 @@ Cổng truy cập tập trung cho hệ sinh thái cộng đồng miễn phí **K
 
 | Nền tảng | Tệp cài đặt | Link cố định (luôn trỏ bản mới nhất) |
 | :--- | :--- | :--- |
-| **Windows (64-bit)** | `ADM-Launcher.exe` | `../../releases/latest/download/ADM-Launcher.exe` |
-| **Android** | `ADM-Launcher.apk` | `../../releases/latest/download/ADM-Launcher.apk` |
+| **Windows (64-bit)** | `ADM-Launcher.exe` | `https://github.com/khanggolden/ADM-App/releases/latest/download/ADM-Launcher.exe` |
+| **Android** | `ADM-Launcher.apk` | `https://github.com/khanggolden/ADM-App/releases/latest/download/ADM-Launcher.apk` |
 | **Web / iOS / macOS** | PWA (Cài trực tiếp từ trình duyệt) | Mở `https://admhub.pages.dev` → **Thêm vào màn hình chính** |
 
 ---
