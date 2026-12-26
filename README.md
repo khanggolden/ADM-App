@@ -5,17 +5,7 @@ Cổng truy cập tập trung cho hệ sinh thái cộng đồng miễn phí **K
 - **Golden Game Store** (Kho game cộng đồng)
 - **Golden Cinema** (Kho phim chất lượng cao)
 
-> **1 nguồn cập nhật duy nhất:** Web, PWA, App Windows và App Android đều kết nối trực tiếp tới hệ thống trung tâm (`admhub.pages.dev`). Mỗi khi có bản cập nhật nội dung, giao diện hoặc bảo mật mới, toàn bộ thiết bị tự động nhận ngay mà không cần cài lại app.
-
----
-
-## Tải ứng dụng (Releases)
-
-| Nền tảng | Tệp cài đặt | Link cố định (luôn trỏ bản mới nhất) |
-| :--- | :--- | :--- |
-| **Windows (64-bit)** | `ADM-Launcher.exe` | `https://github.com/khanggolden/ADM-App/releases/latest/download/ADM-Launcher.exe` |
-| **Android** | `ADM-Launcher.apk` | `https://github.com/khanggolden/ADM-App/releases/latest/download/ADM-Launcher.apk` |
-| **Web / iOS / macOS** | PWA (Cài trực tiếp từ trình duyệt) | Mở `https://admhub.pages.dev` → **Thêm vào màn hình chính** |
+> **1 nguồn cập nhật duy nhất:** Web, PWA, App Windows và App Android đều kết nối trực tiếp tới [ADM Hub](https://admhub.pages.dev).
 
 ---
 
