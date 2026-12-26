@@ -12,11 +12,11 @@
 
 ## 1. Giới thiệu
 **ADM App** là ứng dụng truy cập chính thức của hệ sinh thái cộng đồng **Andromeda Continental**, gom gọn toàn bộ dịch vụ vào một nơi:
-- **ADM Hub** — [admhub.pages.dev](https://admhub.pages.dev) (1 tài khoản dùng chung cho toàn hệ thống)
+- **ADM Hub** — Cổng trung tâm (1 tài khoản dùng chung cho toàn hệ thống)
 - **Golden Game Store** — Kho game cộng đồng
 - **Golden Cinema** — Kho phim chất lượng cao
 
-> **Lưu ý:** Mọi bản cập nhật giao diện, nội dung và tính năng mới đều được đồng bộ tự động từ [admhub.pages.dev](https://admhub.pages.dev). Người dùng không cần tải lại app sau mỗi lần cập nhật.
+> **Lưu ý:** Mọi bản cập nhật giao diện, nội dung và tính năng mới đều được đồng bộ tự động từ máy chủ trung tâm. Người dùng không cần tải lại app sau mỗi lần cập nhật.
 
 ---
 
@@ -37,7 +37,7 @@
 ---
 
 ### Bước 2.3: Dùng trực tiếp trên Web / iOS / macOS (PWA)
-1. Mở [https://admhub.pages.dev](https://admhub.pages.dev) bằng Safari (iPhone/iPad) hoặc Chrome/Edge (máy tính).
+1. Mở trang web **ADM Hub** (từ liên kết cộng đồng được chia sẻ) bằng Safari (iPhone/iPad) hoặc Chrome/Edge (máy tính).
 2. Chọn nút **Chia sẻ → Thêm vào màn hình chính** (iOS) hoặc biểu tượng **Cài đặt ứng dụng** trên thanh địa chỉ (PC).
 3. Mở từ biểu tượng ngoài màn hình chính để dùng tràn viền mượt như ứng dụng gốc.
 
@@ -65,11 +65,11 @@
 
 ## 1. Overview
 **ADM App** is the official lightweight client for the **Andromeda Continental** community ecosystem:
-- **ADM Hub** — [admhub.pages.dev](https://admhub.pages.dev) (Single account across all services)
+- **ADM Hub** — Central portal (Single account across all services)
 - **Golden Game Store** — Community game library
 - **Golden Cinema** — High-quality movie library
 
-> **Note:** Content and interface updates are delivered automatically from [admhub.pages.dev](https://admhub.pages.dev) without requiring app reinstalls.
+> **Note:** Content and interface updates are delivered automatically from the central server without requiring app reinstalls.
 
 ## 2. Installation Guide
 
@@ -84,7 +84,7 @@
 3. Open the downloaded file to install (allow installing from your browser/file manager if prompted).
 
 ### Web / iOS / macOS (PWA)
-1. Visit [https://admhub.pages.dev](https://admhub.pages.dev) in Safari or Chrome/Edge.
+1. Open the **ADM Hub** web portal (via the shared community link) in Safari or Chrome/Edge.
 2. Select **Share → Add to Home Screen** (iOS) or **Install App** in the browser address bar.
 
 ## 3. Account Setup
