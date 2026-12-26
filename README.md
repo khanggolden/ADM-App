@@ -1,4 +1,8 @@
-# ADM Hub — Andromeda Continental
+<p align="center">
+  <img src="assets/adm-logo.png" alt="ADM Hub — Andromeda Continental" width="120" />
+</p>
+
+<h1 align="center">ADM App — Andromeda Continental</h1>
 
 Cổng truy cập tập trung cho hệ sinh thái cộng đồng miễn phí **KHANG GOLDEN · Andromeda Continental**:
 - **ADM Hub** (Tài khoản SSO duy nhất, bảo mật OTP qua email, điều hướng đa dịch vụ)
