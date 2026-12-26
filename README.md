@@ -36,10 +36,8 @@
 
 ---
 
-### Bước 2.3: Dùng trực tiếp trên Web / iOS / macOS (PWA)
-1. Mở trang web **ADM Hub** (từ liên kết cộng đồng được chia sẻ) bằng Safari (iPhone/iPad) hoặc Chrome/Edge (máy tính).
-2. Chọn nút **Chia sẻ → Thêm vào màn hình chính** (iOS) hoặc biểu tượng **Cài đặt ứng dụng** trên thanh địa chỉ (PC).
-3. Mở từ biểu tượng ngoài màn hình chính để dùng tràn viền mượt như ứng dụng gốc.
+### Bước 2.3: Phiên bản iOS / macOS
+> **Đang phát triển.** Hiện tại người dùng iOS / macOS có thể tạm mở trực tiếp qua trình duyệt từ liên kết cộng đồng được chia sẻ.
 
 ---
 
@@ -83,9 +81,8 @@
 2. Download **`ADM-App-Android.apk`**.
 3. Open the downloaded file to install (allow installing from your browser/file manager if prompted).
 
-### Web / iOS / macOS (PWA)
-1. Open the **ADM Hub** web portal (via the shared community link) in Safari or Chrome/Edge.
-2. Select **Share → Add to Home Screen** (iOS) or **Install App** in the browser address bar.
+### iOS / macOS
+> **In development.** In the meantime, iOS / macOS users can access the platform directly through the browser via the shared community link.
 
 ## 3. Account Setup
 1. Open **ADM Hub** and switch to **Register**.
