@@ -1,0 +1,47 @@
+name: Báo lỗi
+description: Báo cáo lỗi khi dùng ADM Hub, App Windows/Android, Game Store hoặc Cinema
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Bạn đang dùng trên nền tảng nào?
+      options:
+        - Web Desktop (Chrome / Edge / Safari...)
+        - Web Mobile (Android / iOS)
+        - App Windows (ADM Launcher .exe)
+        - App Android (ADM Launcher .apk)
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Khu vực gặp lỗi
+      options:
+        - ADM Hub / Đăng nhập / OTP
+        - Golden Game Store
+        - Golden Cinema
+        - Khác
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi
+      placeholder: Chuyện gì đã xảy ra và bạn mong đợi điều gì?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước lặp lại lỗi (nếu nhớ)
+      placeholder: |
+        1. Mở ...
+        2. Bấm vào ...
+        3. Lỗi xuất hiện
+  - type: input
+    id: screenshot
+    attributes:
+      label: Lưu ý bảo mật
+      description: Vui lòng che email cá nhân, mật khẩu và mã OTP trước khi đính kèm ảnh chụp màn hình.

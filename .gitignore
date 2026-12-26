@@ -1,0 +1,29 @@
+# Secrets & local configs (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*secret*
+*token*
+
+# Databases & backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.sql
+
+# Logs & runtime
+*.log
+.venv/
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Release binaries (upload via GitHub Releases, not Git commits)
+*.exe
+*.apk
+*.zip
+*.7z
