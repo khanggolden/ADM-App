@@ -19,16 +19,6 @@ Cổng truy cập tập trung cho hệ sinh thái cộng đồng miễn phí **K
 
 ---
 
-## Tính năng bảo mật chính
-
-- **1 tài khoản dùng chung (SSO)** cho mọi dịch vụ bên trong hệ sinh thái.
-- **Xác minh Email OTP 6 chữ số** khi đăng ký mới (gửi từ `andromeda.continental.official@gmail.com`).
-- **Mã hóa mật khẩu một chiều (`bcrypt`)**, yêu cầu tối thiểu **8 ký tự gồm chữ và số**.
-- **Chống dò mã & chống spam**: khóa tạm sau 5 lần nhập sai OTP, giới hạn tần suất theo IP, bẫy Honeypot ẩn, chặn email rác/tạm thời và tự khóa IP quét đường dẫn nhạy cảm.
-- **Cảnh báo bảo mật tức thì** gửi riêng cho quản trị viên qua Telegram.
-
----
-
 ## Báo lỗi & Đóng góp ý kiến
 
 - Báo lỗi kỹ thuật: mở mục **Issues → Báo lỗi**.
