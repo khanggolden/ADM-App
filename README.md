@@ -42,7 +42,17 @@
 
 ## 3. Bên trong ADM App có gì?
 - **Golden Cinema — Kho phim chất lượng cao:** Xem phim trực tuyến mượt mà, giao diện gọn dễ tìm kiếm theo thể loại, bộ lọc rõ ràng và đồng bộ tài khoản chung với hệ thống.
+
+<p align="center">
+  <img src="assets/golden-cinema.png" alt="Golden Cinema — Ảnh chụp thực tế" width="100%" />
+</p>
+
 - **Golden Game Store — Kho game cộng đồng:** Tổng hợp các tựa game miễn phí dành cho cộng đồng, phân loại gọn gàng, dễ tra cứu và tải về nhanh chóng.
+
+<p align="center">
+  <img src="assets/golden-game-store.png" alt="Golden Game Store — Ảnh chụp thực tế" width="100%" />
+</p>
+
 - **ADM Hub — Cổng trung tâm & các dự án:** Cổng quản lý tài khoản chung và kết nối các dự án đang phát triển của đội ngũ **Andromeda Continental** (các tiện ích cộng đồng, ứng dụng nghe nhạc/lyric, bot tự động và các dự án mở rộng trong tương lai).
 
 ---
